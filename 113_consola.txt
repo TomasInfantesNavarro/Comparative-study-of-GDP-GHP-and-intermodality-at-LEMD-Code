@@ -1,0 +1,3 @@
+Vuelos cargados: 589
+
+HNoReg = 20.083333333333332

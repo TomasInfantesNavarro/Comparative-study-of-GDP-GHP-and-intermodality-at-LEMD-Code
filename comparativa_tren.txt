@@ -1,0 +1,111 @@
+==========================
+  PARTE 1: ANTES DEL TREN
+==========================
+
+--- GDP ANTES DEL TREN ---
+
+RESULTADOS DEL GDP
+Vuelos afectados: 388
+Vuelos con retraso: 388
+Retraso total: 48444.36734693651 min
+Retraso medio: 124.85661687354771 min
+Retraso maximo: 632.7551020408043 min
+Retraso en tierra: 34197.95918367211 min
+Retraso en aire: 14246.408163264376 min
+Retraso no recuperado: 532.0 min
+Vuelos puntuales (15 min o menos): 33.76288659793814 %
+CO2 total por retrasos: 2519556.4627246684 kg
+CO2 en tierra: 319933.71632651746 kg
+CO2 en aire: 2199622.746398151 kg
+Aerolineas con mas retraso total:
+ANE : 11348.755102040404 min en 53 vuelos
+IBE : 9371.551020407751 min en 80 vuelos
+AEA : 6128.22448979551 min en 64 vuelos
+IBS : 5007.387755101815 min en 36 vuelos
+RYR : 3352.3061224487824 min en 34 vuelos
+
+--- GHP ANTES DEL TREN ---
+GHP: vuelos asignados: 389
+Retraso total real: 48693.26530612011 min
+GHP emisiones: vuelos asignados: 389
+Combustible total: 1956487.2578354531 kg
+Emisiones totales: 6182488.28201706 kg de CO2
+Categoria | Fuel vuelo | CO2 vuelo | Fuel tierra | CO2 tierra (kg)
+A | 101677.04632652825 | 321293.2476122374 | 0 | 0
+B | 1262739.8170477457 | 3990235.2490838766 | 1942.3469387752323 | 6137.816326529734
+D | 504530.21152104804 | 1594334.3608842262 | 42082.04081632493 | 132979.24897958673
+E | 26847.053895236797 | 84835.12974285304 | 15014.234693877035 | 47444.981632651434
+F | 75.01679999999999 | 237.06 | 1579.4897959182863 | 4991.187755101784
+GHP pasajeros: vuelos asignados: 389
+Vuelos con retraso en aire: 253
+Vuelos con retraso en tierra: 136
+Coste total para pasajeros: 8132436.1179430615 EUR
+Retraso total GHP (Antes de Tren): 51000000023404.47 min
+Coste GHP en emisiones (Antes de Tren): 51000000336970.19
+Coste GHP pasajeros (Antes de Tren): 51000002179927.92
+==========================
+  PARTE 2: LUEGO DEL TREN
+==========================
+Los trayectos sustituidos por tren son los que tienen los siguientes orígenes:
+
+LEAL
+LEAS
+LEBL
+LECH
+LECO
+LEDA
+LEGR
+LEJR
+LEMG
+LEPP
+LESO
+LEST
+LEVC
+LEXJ
+LEZL
+
+Vuelos totales antes de tren: 589
+Vuelos totales luego de tren: 523
+
+--- GDP LUEGO DEL TREN ---
+
+RESULTADOS DEL GDP
+Vuelos afectados: 340
+Vuelos con retraso: 340
+Retraso total: 30340.489795916685 min
+Retraso medio: 89.2367346938726 min
+Retraso maximo: 556.734693877542 min
+Retraso en tierra: 16094.081632652325 min
+Retraso en aire: 14246.408163264376 min
+Retraso no recuperado: 328.0 min
+Vuelos puntuales (15 min o menos): 40.588235294117645 %
+CO2 total por retrasos: 2356350.523949164 kg
+CO2 en tierra: 156727.77755101302 kg
+CO2 en aire: 2199622.746398151 kg
+Aerolineas con mas retraso total:
+IBE : 5188.693877550731 min en 69 vuelos
+ANE : 4894.265306122234 min en 34 vuelos
+AEA : 3848.8367346935856 min en 54 vuelos
+IBS : 3406.8775510202336 min en 34 vuelos
+RYR : 2596.999999999823 min en 33 vuelos
+
+--- GHP LUEGO DEL TREN ---
+GHP: vuelos asignados: 341
+Retraso total real: 35928.163265304225 min
+GHP emisiones: vuelos asignados: 341
+Combustible total: 1649310.0975116575 kg
+Emisiones totales: 5211811.312298737 kg de CO2
+Categoria | Fuel vuelo | CO2 vuelo | Fuel tierra | CO2 tierra (kg)
+A | 97540.02918367127 | 308220.5264693808 | 0 | 0
+B | 1145403.1007946911 | 3619459.1399777764 | 11.020408163129787 | 34.82448979549013
+D | 351568.8023890806 | 1110970.8283128142 | 24002.857142856046 | 75849.02857142508
+E | 24568.811609522607 | 77636.05345713906 | 5549.8469387752575 | 17537.516326529818
+F | 75.01679999999999 | 237.06 | 590.6122448979254 | 1866.3346938774441
+GHP pasajeros: vuelos asignados: 341
+Vuelos con retraso en aire: 253
+Vuelos con retraso en tierra: 88
+Coste total para pasajeros: 6078893.281911374 EUR
+Retraso total GHP (Luego de Tren): 51000000011369.164 min
+Coste GHP en emisiones (Luego de Tren): 51000000240670.086
+Coste GHP pasajeros (Luego de Tren): 51000001137729.805
+Ahorro total de emisiones: 96300.1015625 gCO2 ( 1.888237273063144e-07 %)
